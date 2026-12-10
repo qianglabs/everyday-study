@@ -1,0 +1,18 @@
+@import './tokens.scss';
+
+// Rice UI 在组件根节点挂载主题类；这里仅覆盖已公开的主题变量。
+.rice-theme-light {
+    --rice-primary-color: #{$sayday-primary};
+    --rice-primary-color-1: #{$sayday-primary-soft};
+    --rice-primary-color-7: #{$sayday-primary-dark};
+    --rice-text-color: #{$sayday-ink};
+    --rice-text-color-2: #{$sayday-muted};
+    --rice-text-color-3: #a6b2c6;
+    --rice-border-color: #{$sayday-line};
+    --rice-background: #{$sayday-canvas};
+    --rice-background-2: #{$sayday-surface};
+    --rice-hover-color: #edf2fc;
+    --rice-button-default-border: #{$sayday-line};
+    --rice-button-default-background: #{$sayday-surface};
+    --rice-progress-background: #dfe8f9;
+}
